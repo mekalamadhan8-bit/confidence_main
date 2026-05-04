@@ -382,25 +382,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 👥 Team
-
-<div>
-
-**ConfidenceLab Development Team**
-
-- **H. Uday Kumar** - [GitHub](https://github.com/udaykumar0515)
-- **S. Muskan** - [GitHub](https://github.com/muski630346)
-- **D. Vijay Baskar**
-- **M. Abhinai**
-
-</div>
-
----
-
-## 🙏 Acknowledgments
-
-- **Vosk** for speech recognition capabilities
-- **DeepFace** for facial emotion analysis
-- **MediaPipe** for body language detection
-- **React** and **FastAPI** communities for excellent documentation
-- **OpenAI** for inspiration in AI-powered applications
