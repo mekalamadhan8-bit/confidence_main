@@ -1,0 +1,33 @@
+# Core FastAPI dependencies
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.20
+pydantic==2.10.3
+
+# Computer Vision and ML (specific compatible versions)
+opencv-python==4.10.0.84
+numpy==1.26.4
+Pillow==10.4.0
+
+# Audio Processing (compatible versions)
+moviepy==1.0.3
+vosk==0.3.45
+sounddevice==0.4.6
+librosa==0.10.1
+scipy==1.11.4
+
+# Computer Vision and Pose Detection
+mediapipe==0.10.8
+
+# Deep Learning (compatible versions)
+tensorflow==2.15.0
+tf-keras==2.15.0
+deepface==0.0.79
+
+# Utilities
+requests==2.32.3
+tqdm==4.66.5
+python-dotenv==1.0.1
+
+# Data handling
+pandas==2.2.3
